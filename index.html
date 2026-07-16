@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Business Plan: La Best Poutine Ever - Qatar</title>
+    <style>
+        /* CSS Page Setup with PDF/Print Media Support */
+        @page {
+            size: A4;
+            margin: 20mm 15mm;
+            @bottom-right {
+                content: counter(page);
+                font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+                font-size: 8pt;
+                color: #888888;
+            }
+            @bottom-left {
+                content: "La Best Poutine Ever — Qatar Franchise Business Plan";
+                font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+                font-size: 8pt;
+                color: #888888;
+            }
+        }
+
+        /* Base Typography */
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            font-size: 10pt;
+            line-height: 1.6;
+            color: #2D3748;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+
+        h1, h2, h3, h4 {
+            color: #8B1E3F; /* Elegant Qatari Maroon Accent */
+            font-weight: 700;
+            margin-top: 0;
+        }
+
+        h1 {
+            font-size: 24pt;
+            line-height: 1.2;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            font-size: 14pt;
+            border-bottom: 2px solid #8B1E3F;
+            padding-bottom: 4px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        h3 {
+            font-size: 11pt;
+            color: #3182CE; /* Subtle blue for operational sections */
+            margin-top: 15px;
+            margin-bottom: 8px;
+        }
+
+        p {
+            margin-top: 0;
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+
+        /* Layout utilities */
+        .page-break-before {
+            page-break-before: always;
+        }
+        
+        .avoid-break {
+            page-break-inside: avoid;
+        }
+
+        /* Cover Page Styling */
+        .cover-page {
+            height: 257mm; /* Absolute control of first page height to fit within A4 */
+            position: relative;
+            box-sizing: border-box;
+            padding-top: 40mm;
+        }
+
+        .cover-header-bar {
+            background-color: #8B1E3F;
+            height: 12px;
+            width: 100%;
+            position: absolute;
+            top: -20mm;
+            left: -15mm;
+            right: -15mm;
+        }
+
+        .cover-title {
+            font-size: 32pt;
+            color: #8B1E3F;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 10px;
+        }
+
+        .cover-subtitle {
+            font-size: 16pt;
+            color: #4A5568;
+            font-weight: 300;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+        }
+
+        .cover-badge {
+            display: inline-block;
+            background-color: #E2E8F0;
+            color: #4A5568;
+            padding: 6px 14px;
+            font-size: 9pt;
+            font-weight: 600;
+            border-radius: 4px;
+            margin-bottom: 50mm;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .cover-meta {
+            position: absolute;
+            bottom: 10mm;
+            left: 0;
+            width: 100%;
+            border-top: 1px solid #E2E8F0;
+            padding-top: 15px;
+        }
+
+        .meta-grid {
+            display: table;
+            width: 100%;
+        }
+
+        .meta-col {
+            display: table-cell;
+            width: 50%;
+            vertical-align: top;
+        }
+
+        .meta-label {
+            font-size: 8pt;
+            color: #718096;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 2px;
+        }
+
+        .meta-value {
+            font-size: 10pt;
+            font-weight: 600;
+            color: #2D3748;
+        }
+
+        /* Tables & Financial Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            margin-bottom: 20px;
+        }
+
+        th {
+            background-color: #8B1E3F;
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 9pt;
+            text-align: left;
+            padding: 8px 10px;
+            border: 1px solid #8B1E3F;
+        }
+
+        td {
+            padding: 8px 10px;
+            font-size: 9pt;
+            border: 1px solid #E2E8F0;
+        }
+
+        tr:nth-child(even) {
+            background-color: #F7FAFC;
+        }
+
+        .text-right {
+            text-align: right;
+        }
+
+        .text-bold {
+            font-weight: bold;
+        }
+
+        /* Callout Boxes */
+        .callout-box {
+            background-color: #FDF2F2;
+            border-left: 4px solid #8B1E3F;
+            padding: 12px 15px;
+            margin: 15px 0;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .callout-title {
+            font-weight: 700;
+            color: #8B1E3F;
+            margin-bottom: 5px;
+            font-size: 9.5pt;
+        }
+
+        .callout-content {
+            font-size: 9pt;
+            margin: 0;
+        }
+
+        /* Highlight Metric Cards */
+        .metric-table {
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        .metric-card {
+            background-color: #F7FAFC;
+            border: 1px solid #E2E8F0;
+            border-radius: 6px;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .metric-value {
+            font-size: 16pt;
+            font-weight: 700;
+            color: #8B1E3F;
+            margin-bottom: 2px;
+        }
+
+        .metric-label {
+            font-size: 8pt;
+            color: #718096;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        /* Lists */
+        ul {
+            margin-top: 0;
+            margin-bottom: 12px;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- PAGE 1: COVER PAGE -->
+    <div class="cover-page">
+        <div class="cover-header-bar"></div>
+        <div class="cover-title">LA BEST POUTINE EVER</div>
+        <div class="cover-subtitle">QATAR FRANCHISE BUSINESS PLAN</div>
+        <div class="cover-badge">Flagship Branch & GCC Expansion Strategy</div>
+        
+        <div class="callout-box" style="margin-top: 20mm;">
+            <div class="callout-title">Investment Overview</div>
+            <p class="callout-content" style="text-align: left;">
+                A unique opportunity to partner with an established, high-margin Canadian comfort food brand 
+                and launch Doha's first authentic French-Canadian "poutinerie". Anchored by premium proprietary imports 
+                and localized high-quality supply chains.
+            </p>
+        </div>
+
+        <div class="cover-meta">
+            <div class="meta-grid">
+                <div class="meta-col">
+                    <div class="meta-label">Prepared For</div>
+                    <div class="meta-value">Qatari Investment Partners & Family Offices</div>
+                    <div class="meta-label" style="margin-top: 10px;">Proposed Location</div>
+                    <div class="meta-value">Lusail Boulevard / The Pearl, Doha</div>
+                </div>
+                <div class="meta-col" style="padding-left: 20px;">
+                    <div class="meta-label">Required Funding</div>
+                    <div class="meta-value" style="color: #8B1E3F; font-size: 12pt;">QAR 650,000</div>
+                    <div class="meta-label" style="margin-top: 10px;">Target Payback</div>
+                    <div class="meta-value">14 – 18 Months</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 2: EXECUTIVE SUMMARY & CONCEPT -->
+    <div class="page-break-before">
+        <h2>1. Executive Summary & Brand Identity</h2>
+        <p>
+            <strong>La Best Poutine Ever</strong> is a highly recognized French-Canadian specialty concept. Originating as a popular brick-and-mortar restaurant chain serving over 15 styles of artisanal poutines, the brand strategically pivoted to packaging and distributing its proprietary, award-winning dry gravy mix globally. This transition presents a highly lucrative franchise opportunity for Qatari investors: the ability to establish a premier physical footprint in Doha, utilizing the certified imported intellectual property (IP) and brand equity of the Canadian parent company.[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span)
+        </p>
+        <p>
+            The project involves the launch of a single, premium fast-casual flagship branch situated in a high-foot-traffic lifestyle hub in Doha (e.g., Lusail Boulevard or Medina Centrale at The Pearl). This location will serve as both a high-volume retail shop and a primary fulfillment hub for Doha's dominant delivery aggregators.[span_2](start_span)[span_2](end_span)[span_3](start_span)[span_3](end_span)
+        </p>
+
+        <div class="callout-box">
+            <div class="callout-title">The Unique Selling Proposition (USP)</div>
+            <p class="callout-content">
+                Unlike local multi-cuisine operators who offer generic, chemically-processed "loaded fries", we are introducing the <strong>authentic Canadian standard</strong>: proprietary Quebecois gravy, hand-cut twice-cooked high-starch potatoes, and fresh, squeaky Halal cheese curds.[span_4](start_span)[span_4](end_span)[span_5](start_span)[span_5](end_span)
+            </p>
+        </div>
+
+        <h2>2. Market Analysis: The Doha Opportunity</h2>
+        <p>
+            The Qatari food and beverage (F&B) sector is driven by high per capita disposable incomes, a young and diverse demographic profile, and an active evening and late-night socializing culture.[span_6](start_span)[span_6](end_span)[span_7](start_span)[span_7](end_span)
+        </p>
+        <ul>
+            <li><strong>Target Demographics:</strong> High-spending local Qatari youth searching for novel culinary trends, the extensive North American expat community, and the massive weekend/late-night casual dining demographic.[span_8](start_span)[span_8](end_span)[span_9](start_span)[span_9](end_span)</li>
+            <li><strong>Unmet Demand:</strong> While "loaded fries" are ubiquitous on delivery applications, premium comfort dishes built around genuine, high-quality international recipes are significantly underrepresented.[span_10](start_span)[span_10](end_span)[span_11](start_span)[span_11](end_span)</li>
+            <li><strong>Market Sizing:</strong> Fast-casual delivery represents over 55% of the total F&B transactional volume in metropolitan Doha, making our streamlined, high-speed concept perfectly suited for platforms like Talabat and Snoonu.[span_12](start_span)[span_12](end_span)[span_13](start_span)[span_13](end_span)</li>
+        </ul>
+    </div>
+
+    <!-- PAGE 3: MENU, LOCALIZATION & OPERATIONS -->
+    <div class="page-break-before">
+        <h2>3. Menu Strategy & Supply Chain Localization</h2>
+        <p>
+            The success of this concept lies in the structural simplicity of the menu, allowing for low waste, high kitchen speed, and absolute quality consistency.[span_14](start_span)[span_14](end_span)[span_15](start_span)[span_15](end_span)
+        </p>
+        
+        <table class="metric-table">
+            <tr>
+                <td style="width: 33%;" class="metric-card">
+                    <div class="metric-value">Imported</div>
+                    <div class="metric-label">Proprietary Dry Gravy Mix</div>
+                </td>
+                <td style="width: 33%;" class="metric-card">
+                    <div class="metric-value">Local 100% Halal</div>
+                    <div class="metric-label">Fresh Cheese Curds</div>
+                </td>
+                <td style="width: 33%;" class="metric-card">
+                    <div class="metric-value">Hand-Cut</div>
+                    <div class="metric-label">Premium Russet Potatoes</div>
+                </td>
+            </tr>
+        </table>
+
+        <h3>Critical Supply Chain Strategy:</h3>
+        <ul>
+            <li><strong>The Gravy (IP Import):</strong> Imported as a dry concentrated mix directly from Canada. This reduces shipping weight and custom clearance hurdles, secures a shelf-life of 18+ months, and ensures absolute flavor consistency.[span_16](start_span)[span_16](end_span)[span_17](start_span)[span_17](end_span)</li>
+            <li><strong>The Cheese Curds (Local Partnership):</strong> Real poutine requires daily-fresh cheese curds. We will contract with a boutique local dairy farm in Qatar to manufacture fresh cheese curds using Halal microbial rennet, supporting local food security while guaranteeing the signature "squeak".[span_18](start_span)[span_18](end_span)[span_19](start_span)[span_19](end_span)</li>
+            <li><strong>The Potato Selection:</strong> Sourced locally but restricted to high-solids Russet potatoes. Double-cooked using the traditional Quebecois method (low-temp blanch followed by high-temp crisping).[span_20](start_span)[span_20](end_span)[span_21](start_span)[span_21](end_span)</li>
+        </ul>
+
+        <h2>4. The Flagship Menu Showcase</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 30%;">Menu Item</th>
+                    <th style="width: 50%;">Description</th>
+                    <th style="width: 20%;" class="text-right">Price (QAR)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="text-bold">The Classic Quebec</td>
+                    <td>Double-fried crisp fries, fresh local cheese curds, and La Best signature hot gravy.</td>
+                    <td class="text-right">QAR 35</td>
+                </tr>
+                <tr>
+                    <td class="text-bold">Smoked Beef Brisket</td>
+                    <td>Our classic poutine topped with 12-hour slow-smoked brisket and a touch of hickory BBQ.</td>
+                    <td class="text-right">QAR 48</td>
+                </tr>
+                <tr>
+                    <td class="text-bold">The Doha Shawarma Twist</td>
+                    <td>A regional fusion topped with marinated pulled chicken shawarma and garlic toum.</td>
+                    <td class="text-right">QAR 45</td>
+                </tr>
+                <tr>
+                    <td class="text-bold">Maple-Glazed Crispy Chicken</td>
+                    <td>Combining sweet Canadian maple-mustard glaze over crispy tenderized breast pieces on poutine.</td>
+                    <td class="text-right">QAR 47</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- PAGE 4: FINANCIAL PLAN & PROJECTIONS -->
+    <div class="page-break-before">
+        <h2>5. Capital Expenditure (CAPEX) & Phase 1 Funding</h2>
+        <p>
+            The project requires a total initial capitalization of <strong>QAR 650,000</strong> to fund the legal setup, franchise acquisition, kitchen equipment installation, and early-stage operational cash runway.[span_22](start_span)[span_22](end_span)[span_23](start_span)[span_23](end_span)
+        </p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 45%;">Capital Requirement Category</th>
+                    <th style="width: 35%;">Strategic Purpose</th>
+                    <th style="width: 20%;" class="text-right">Amount (QAR)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="text-bold">Franchise & Exclusivity Fees</td>
+                    <td>Exclusive master franchise territorial rights for Qatar.</td>
+                    <td class="text-right">100,000</td>
+                </tr>
+                <tr>
+                    <td class="text-bold">Location Fit-out & Design</td>
+                    <td>Premium interior styling, structural changes, customer counter.</td>
+                    <td class="text-right">250,000</td>
+                </tr>
+                <tr>
+                    <td class="text-bold">Industrial Kitchen Equipment</td>
+                    <td>High-recovery commercial fryers, prep tables, customized hot holding.</td>
+                    <td class="text-right">120,000</td>
+                </tr>
+                <tr>
+                    <td class="text-bold">Licenses, Permits & Legal</td>
+                    <td>MOPH approvals, Commercial Registration (CR), municipality permits.</td>
+                    <td class="text-right">30,000</td>
+                </tr>
+                <tr>
+                    <td class="text-bold">Initial Inventory & Shipping</td>
+                    <td>Bulk import of Canadian dry gravy mix, packaging, branding.</td>
+                    <td class="text-right">50,000</td>
+                </tr>
+                <tr>
+                    <td class="text-bold">Working Capital Runway</td>
+                    <td>Unrestricted liquid buffer for salaries and rent (First 3-6 months).</td>
+                    <td class="text-right">100,000</td>
+                </tr>
+                <tr style="background-color: #E2E8F0;">
+                    <td class="text-bold" colspan="2">TOTAL PHASE 1 CAPEX REQUIRED</td>
+                    <td class="text-bold text-right" style="color: #8B1E3F;">QAR 650,000</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="avoid-break">
+            <h2>6. Unit Economics & Profitability Targets</h2>
+            <p>
+                Due to the low baseline ingredient cost of potatoes paired with efficient dry-mix import structures, the unit economics are highly defensive against food inflation.[span_24](start_span)[span_24](end_span)[span_25](start_span)[span_25](end_span)
+            </p>
+            <ul>
+                <li><strong>Average Portions Sold per Day:</strong> 150 – 180 (In-store & Delivery combined)[span_26](start_span)[span_26](end_span)[span_27](start_span)[span_27](end_span)</li>
+                <li><strong>Average Ticket Size (Revenue per head):</strong> QAR 42.00[span_28](start_span)[span_28](end_span)</li>
+                <li><strong>Target Cost of Goods Sold (COGS):</strong> 26.5%[span_29](start_span)[span_29](end_span)</li>
+                <li><strong>Target EBITDA Margin:</strong> 32% (Upon stabilization at month 6)[span_30](start_span)[span_30](end_span)</li>
+                <li><strong>Projected Payback Horizon:</strong> 14 to 18 months post-launch[span_31](start_span)[span_31](end_span)[span_32](start_span)[span_32](end_span)</li>
+            </ul>
+        </div>
+
+        <div class="callout-box" style="margin-top: 20px;">
+            <div class="callout-title">Investment Structure & Alignment</div>
+            <p class="callout-content">
+                We are proposing an equity-based joint venture model. Qatari investors providing the seed capital of QAR 650,000 will receive an attractive equity stake (up to 49%) in the parent operating LLC, alongside preferred distribution rights during the initial capital repayment phase.[span_33](start_span)[span_33](end_span)[span_34](start_span)[span_34](end_span)
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
+<html>
+
+</html>
